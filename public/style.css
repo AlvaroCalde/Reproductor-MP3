@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.player {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cover {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.player h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+#title {
+    font-size: 1.15rem;
+    color: #222;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#artist {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 18px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.controls button {
+    background: #f0f3f8;
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.controls button:hover {
+    background: #e1e8f5;
+    transform: scale(1.08);
+}
+
+#play {
+    width: 54px;
+    height: 54px;
+    font-size: 1.3rem;
+    background: #2a5298;
+    color: #fff;
+}
+
+#play:hover {
+    background: #1e3c72;
+}
+
+#shuffle.active {
+    background: #2a5298;
+    color: #fff;
+    transform: scale(1.12);
+}
+
+.progress {
+    margin-bottom: 14px;
+}
+
+.progress input[type="range"],
+.volume input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+    accent-color: #2a5298;
+}
+
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vol-icon {
+    font-style: normal;
+    font-size: 1rem;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "reproductor-mp3",
+  "version": "1.0.0",
+  "description": "Reproductor MP3/M4A con servidor Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
